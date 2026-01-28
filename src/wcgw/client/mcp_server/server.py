@@ -154,7 +154,7 @@ CUSTOM_INSTRUCTIONS = None
 async def main(shell_path: str = "") -> None:
     global BASH_STATE, CUSTOM_INSTRUCTIONS
     CONFIG.update(3, 55, 5)
-    version = str(metadata.version("wcgw"))
+    version = str(metadata.version("iflow-mcp_rusiaaman_wcgw"))
 
     # Read custom instructions from environment variable
     CUSTOM_INSTRUCTIONS = os.getenv("WCGW_SERVER_INSTRUCTIONS")
